@@ -1,0 +1,12 @@
+[package]
+name = "glance-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+glance-core = { path = "../glance-core" }
+glance-win = { path = "../glance-win" }
+mimalloc.workspace = true
+windows.workspace = true

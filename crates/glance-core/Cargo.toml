@@ -1,0 +1,25 @@
+[package]
+name = "glance-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+compact_str.workspace = true
+hmac.workspace = true
+itoa.workspace = true
+nucleo-matcher.workspace = true
+pbkdf2.workspace = true
+rand.workspace = true
+rustc-hash.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+unicode-normalization.workspace = true
+xxhash-rust.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "core_bench"
+harness = false

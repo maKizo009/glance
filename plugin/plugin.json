@@ -1,0 +1,11 @@
+﻿{
+    "name":  "glance",
+    "displayName":  "Glance",
+    "version":  "0.1.0",
+    "description":  "Glance: percepcao e controle de desktop Windows em texto estruturado (UIA + OCR local + fallback visual) com baixa latencia e economia de tokens.",
+    "suggestedPrompts":  [
+                             "Liste as janelas abertas no Windows e descreva a janela em foco",
+                             "Abra o Bloco de Notas, escreva um resumo e salve o arquivo",
+                             "Encontre o botao de configuracoes na janela ativa usando texto estruturado"
+                         ]
+}

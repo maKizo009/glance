@@ -1,0 +1,11 @@
+﻿{
+  "mcpServers": {
+    "glance-desktop": {
+      "command": "<PATH_TO_GLANCE_REPO>\\target\\release\\glance-mcp.exe",
+      "args": [],
+      "env": {
+        "DESKTOP_AGENT_APP_NAME": "Glance"
+      }
+    }
+  }
+}
